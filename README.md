@@ -58,4 +58,3 @@ done
 ```bash
 curl -s http://localhost:8080/api/v1/events/acme-prod-key
 ```
-# rate-limiter
